@@ -4,36 +4,40 @@ import { siteConfig } from "@/lib/site-config";
 
 const planYourVisitLinks = [
   { label: "All Excursions", href: "/excursions" },
-  { label: "Shore Excursions Guide", href: "/bergen-shore-excursions" },
-  { label: "Bergen Port Guide", href: "/bergen-port-guide" },
-  { label: "One Day in Bergen", href: "/one-day-in-bergen" },
-  { label: "Best Time to Visit Bergen", href: "/best-time-to-visit-bergen" },
-  { label: "Is Bergen Worth Visiting?", href: "/is-bergen-worth-visiting" },
+  { label: "Alesund Port Guide", href: "/alesund-port-guide" },
+  { label: "One Day in Alesund", href: "/one-day-in-alesund" },
+  { label: "Is Alesund Worth Visiting?", href: "/is-alesund-worth-visiting" },
 ] as const;
 
 const cruiseToolsLinks = [
-  { label: "Mostraumen Fjord Cruise", href: "/excursions/fjord-cruise-to-mostraumen" },
-  { label: "Best of Bergen Funicular", href: "/excursions/bergen-funicular-railway" },
-  { label: "Bergen Walking Tour", href: "/excursions/bergen-walking-tour" },
-  { label: "Mount Fløyen Viewpoint", href: "/excursions/mount-floyen-viewpoint" },
-  { label: "Private Sightseeing", href: "/excursions/private-bergen-sightseeing" },
+  {
+    label: "Highlights & Mount Aksla",
+    href: "/excursions/alesund-highlights-mount-aksla",
+  },
+  { label: "Alesund Walking Tour", href: "/excursions/alesund-walking-tour" },
+  { label: "Alnes Lighthouse", href: "/excursions/alnes-lighthouse" },
+  { label: "Atlantic Ocean Park", href: "/excursions/atlantic-ocean-park" },
+  {
+    label: "Fjord & Island Scenic Tour",
+    href: "/excursions/fjord-island-scenic-tour",
+  },
 ] as const;
 
 const whyBookWithUs = [
   "Cruise passenger friendly",
   "Return to ship timing guidance",
-  "Bergen fjord and city specialists",
+  "Local Norway specialists",
 ] as const;
 
 const trustBullets = [
   "Return-to-ship friendly itineraries",
   "Cruise passenger focused guides",
-  "Bryggen, fjord, and Fløyen planning",
+  "Mount Aksla, Art Nouveau, and fjord planning",
 ] as const;
 
 const ctaSecondaryLinks = [
-  { label: "Bergen Port Guide", href: "/bergen-port-guide" },
-  { label: "One Day in Bergen", href: "/one-day-in-bergen" },
+  { label: "Alesund Port Guide", href: "/alesund-port-guide" },
+  { label: "One Day in Alesund", href: "/one-day-in-alesund" },
 ] as const;
 
 function FooterColumn({
@@ -59,11 +63,11 @@ export function SiteFooter() {
       <section className="border-t border-white/10 bg-navy text-white">
         <div className="mx-auto max-w-3xl px-4 py-10 text-center sm:px-6 sm:py-12">
           <h2 className="text-xl font-bold sm:text-2xl">
-            Ready to plan your Bergen cruise day?
+            Ready to plan your Alesund cruise day?
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-white/80 sm:text-base">
             Browse shore excursions, port guides, and planning tools designed
-            specifically for cruise passengers visiting Bergen.
+            specifically for cruise passengers visiting Alesund.
           </p>
           <Link
             href={siteConfig.shoreExcursionsPath}
@@ -102,9 +106,9 @@ export function SiteFooter() {
                 {siteConfig.name}
               </Link>
               <p className="mt-3 max-w-sm text-sm leading-6 text-white/65">
-                Independent Bergen cruise port guides and shore excursion
-                planning for passengers visiting Bryggen, the fjords, and
-                Norway&apos;s gateway city.
+                Independent Alesund cruise port guides and shore excursion
+                planning for passengers visiting Art Nouveau streets, Mount
+                Aksla viewpoints, and Sunnmøre coastal scenery.
               </p>
               <ul className="mt-4 space-y-2">
                 {trustBullets.map((item) => (

@@ -52,12 +52,12 @@ export function ContentPage({
   faqs,
   breadcrumbs,
   belowHero,
-  ctaTitle = "Plan your Bergen shore excursion",
+  ctaTitle = "Plan your Alesund shore excursion",
   ctaText = "Browse cruise-friendly tours designed around your ship's time in port, with enough margin to return before all aboard.",
   ctaHref = siteConfig.shoreExcursionsPath,
-  ctaButtonLabel = "View Bergen shore excursions",
+  ctaButtonLabel = "View Alesund shore excursions",
   showShipReassurance = true,
-  relatedSectionTitle = "Related Bergen guides",
+  relatedSectionTitle = "Related Alesund guides",
 }: ContentPageProps) {
   const schema = [
     buildWebPageSchema({

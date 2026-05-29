@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 
 import {
-  bergenPortDayPlannerConfig,
+  alesundPortDayPlannerConfig,
   calculatePortMinutes,
   formatPortDuration,
   getConfidenceTone,
@@ -59,7 +59,7 @@ function RecommendationCard({
 }
 
 export function CruisePortDayPlanner({
-  config = bergenPortDayPlannerConfig,
+  config = alesundPortDayPlannerConfig,
 }: CruisePortDayPlannerProps) {
   const [arrival, setArrival] = useState("");
   const [departure, setDeparture] = useState("");

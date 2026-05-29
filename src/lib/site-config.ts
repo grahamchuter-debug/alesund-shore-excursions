@@ -1,13 +1,13 @@
 import { imageAlts, siteImages } from "@/lib/site-images";
 
 export const siteConfig = {
-  name: "Bergen Shore Excursions",
-  url: "https://bergenshoreexcursions.com",
+  name: "Alesund Shore Excursions",
+  url: "https://alesundshoreexcursions.com",
   locale: "en_GB",
   defaultDescription:
-    "Independent Bergen cruise port guides and shore excursion planning for passengers visiting Norway's gateway to the fjords, Bryggen, and Mount Fløyen.",
+    "Independent Alesund cruise port guides and shore excursion planning for passengers visiting Norway's Art Nouveau coastal town, Mount Aksla viewpoints, and Sunnmøre fjord scenery.",
   defaultOgImage: siteImages.hero,
   defaultOgImageAlt: imageAlts.hero,
-  copyrightEntity: "Bergen Shore Excursions",
+  copyrightEntity: "Alesund Shore Excursions",
   shoreExcursionsPath: "/excursions",
 } as const;

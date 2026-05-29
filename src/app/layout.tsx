@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default:
-      "Bergen Shore Excursions | Cruise Port Tours & Fjord Guides",
+      "Alesund Shore Excursions | Cruise Port Tours & Art Nouveau Guides",
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.defaultDescription,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Bergen Shore Excursions | Cruise Port Tours & Fjord Guides",
+      "Alesund Shore Excursions | Cruise Port Tours & Art Nouveau Guides",
     description: siteConfig.defaultDescription,
     url: siteConfig.url,
     siteName: siteConfig.name,
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Bergen Shore Excursions | Cruise Port Tours & Fjord Guides",
+      "Alesund Shore Excursions | Cruise Port Tours & Art Nouveau Guides",
     description: siteConfig.defaultDescription,
     images: [siteConfig.defaultOgImage],
   },

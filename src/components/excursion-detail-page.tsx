@@ -213,15 +213,15 @@ export function ExcursionDetailPage({ excursion }: ExcursionDetailPageProps) {
               </div>
               <p className="leading-7">
                 Read the{" "}
-                <Link href="/bergen-port-guide" className="content-link">
-                  Bergen port guide
+                <Link href="/alesund-port-guide" className="content-link">
+                  Alesund port guide
                 </Link>
                 , plan your day with our{" "}
-                <Link href="/one-day-in-bergen" className="content-link">
-                  one day in Bergen
+                <Link href="/one-day-in-alesund" className="content-link">
+                  one day in Alesund
                 </Link>{" "}
                 itinerary, and use the{" "}
-                <Link href="/bergen-shore-excursions" className="content-link">
+                <Link href="/#planner" className="content-link">
                   Cruise Smart Planner
                 </Link>{" "}
                 to match tours to your hours ashore.
@@ -279,7 +279,7 @@ export function ExcursionDetailPage({ excursion }: ExcursionDetailPageProps) {
           <section className="bg-surface-muted">
             <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
               <h2 className="mb-4 text-xl font-bold text-slate-900">
-                Plan your Bergen port day
+                Plan your Alesund port day
               </h2>
               <ul className="flex flex-wrap gap-3">
                 {excursion.relatedLinks.map((link) => (

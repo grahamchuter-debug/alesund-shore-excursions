@@ -24,11 +24,11 @@ export type CruisePortDayPlannerConfig = {
   tiers: readonly PortTimeTier[];
 };
 
-export const bergenPortDayPlannerConfig: CruisePortDayPlannerConfig = {
-  portName: "Bergen",
-  heading: "Bergen Cruise Smart Planner™",
+export const alesundPortDayPlannerConfig: CruisePortDayPlannerConfig = {
+  portName: "Alesund",
+  heading: "Alesund Cruise Smart Planner™",
   subtitle: "Plan your shore excursions around your actual time in port.",
-  supportingCopy: "Built specifically for cruise passengers visiting Bergen.",
+  supportingCopy: "Built specifically for cruise passengers visiting Alesund.",
   returnBufferNote:
     "Always confirm your cruise line's official all-aboard time, as this may be earlier than the published departure time.",
   tiers: [
@@ -39,18 +39,21 @@ export const bergenPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       confidenceScore: 40,
       confidenceLabel: "Limited Port Call",
       confidenceMessage:
-        "Best suited to a compact city walk or self-guided Bryggen and harbour sightseeing.",
+        "Best suited to a compact walking tour or self-guided stroll through the Art Nouveau centre and harbour.",
       excursions: [
         {
-          label: "Bergen Walking Tour",
-          href: "/excursions/bergen-walking-tour",
+          label: "Alesund Walking Tour",
+          href: "/excursions/alesund-walking-tour",
         },
-        { label: "Bryggen and harbour sightseeing" },
+        {
+          label: "Mount Aksla viewpoint",
+          href: "/excursions/alesund-highlights-mount-aksla",
+        },
       ],
       dayPlan: [
-        "Disembark promptly and stay within walking distance of Vågen harbour",
-        "Choose a 2-hour guided walk or a self-guided loop through Bryggen and Torget",
-        "Skip Mostraumen fjord cruises and Mount Fløyen — not enough margin",
+        "Disembark promptly and stay within walking distance of the town centre",
+        "Choose a short guided walk or climb the 418 steps to Mount Aksla if time allows",
+        "Skip Alnes Lighthouse and fjord-island tours — not enough margin",
         "Be back at the gangway by your recommended return time",
       ],
     },
@@ -61,91 +64,81 @@ export const bergenPortDayPlannerConfig: CruisePortDayPlannerConfig = {
       confidenceScore: 65,
       confidenceLabel: "Short but Usable Port Call",
       confidenceMessage:
-        "Good for a walking tour, Mount Fløyen viewpoint, or a carefully timed city tour with funicular.",
+        "Good for Alnes Lighthouse, Atlantic Ocean Park, or a highlights tour with Mount Aksla.",
       excursions: [
         {
-          label: "Bergen Walking Tour",
-          href: "/excursions/bergen-walking-tour",
+          label: "Alnes Lighthouse Shore Excursion",
+          href: "/excursions/alnes-lighthouse",
         },
         {
-          label: "Mount Fløyen Viewpoint",
-          href: "/excursions/mount-floyen-viewpoint",
-        },
-        {
-          label: "Best of Bergen with Funicular Railway",
-          href: "/excursions/bergen-funicular-railway",
+          label: "Atlantic Ocean Park Experience",
+          href: "/excursions/atlantic-ocean-park",
         },
       ],
       dayPlan: [
-        "Arrive in Bergen and head to your excursion meeting point",
-        "Morning or early afternoon: walking tour or Fløibanen ride to Mount Fløyen",
-        "Add the funicular city tour only if return times are confirmed",
+        "Arrive in Alesund and head to your excursion meeting point",
+        "Morning or early afternoon: Alnes Lighthouse or Atlantic Ocean Park",
+        "Add a short harbour walk only if return times are confirmed",
         "Allow 45 minutes before all aboard to reach the cruise port",
       ],
     },
     {
       minHours: 6,
-      maxHours: 10,
-      label: "6–10 hours",
+      maxHours: 8,
+      label: "6–8 hours",
       confidenceScore: 90,
       confidenceLabel: "Strong Port Call",
       confidenceMessage:
-        "Enough time for the Mostraumen fjord cruise, a funicular city tour, or walking tour with sensible return buffer.",
+        "Enough time for the Fjord & Island Scenic Tour or a highlights tour combined with harbour sightseeing.",
       excursions: [
         {
-          label: "Fjord Cruise to Mostraumen",
-          href: "/excursions/fjord-cruise-to-mostraumen",
+          label: "Fjord & Island Scenic Tour",
+          href: "/excursions/fjord-island-scenic-tour",
         },
         {
-          label: "Best of Bergen with Funicular Railway",
-          href: "/excursions/bergen-funicular-railway",
-        },
-        {
-          label: "Bergen Walking Tour",
-          href: "/excursions/bergen-walking-tour",
+          label: "Alesund Highlights & Mount Aksla",
+          href: "/excursions/alesund-highlights-mount-aksla",
         },
       ],
       dayPlan: [
-        "Arrive in Bergen and confirm your first excursion departure",
-        "Morning: Mostraumen fjord cruise or Best of Bergen funicular tour",
-        "Midday: Lunch near Torget or Bryggen",
-        "Afternoon: Walking tour or Mount Fløyen if time allows",
+        "Arrive in Alesund and confirm your first excursion departure",
+        "Morning: Fjord & Island Scenic Tour or Highlights & Mount Aksla",
+        "Midday: Lunch in the harbour area near Brosundet",
         "Return to port by recommended return time",
       ],
     },
     {
-      minHours: 10,
+      minHours: 8,
       maxHours: null,
-      label: "10+ hours",
+      label: "8+ hours",
       confidenceScore: 95,
       confidenceLabel: "Excellent Full Day",
       confidenceMessage:
-        "Ideal for combining a fjord cruise with city sightseeing, private touring, or walking tour plus Mount Fløyen.",
+        "Ideal for combining Mount Aksla, coastal touring, and scenic fjord-island combinations.",
       conversionNote:
-        "Most cruise passengers with 8+ hours in Bergen choose the Mostraumen fjord cruise as their headline shore excursion.",
+        "Most cruise passengers with 8+ hours in Alesund combine the Highlights & Mount Aksla tour with Alnes Lighthouse or the Fjord & Island Scenic Tour.",
       excursions: [
         {
-          label: "Fjord Cruise to Mostraumen",
-          href: "/excursions/fjord-cruise-to-mostraumen",
+          label: "Alesund Highlights & Mount Aksla",
+          href: "/excursions/alesund-highlights-mount-aksla",
         },
         {
-          label: "Best of Bergen with Funicular Railway",
-          href: "/excursions/bergen-funicular-railway",
+          label: "Alnes Lighthouse Shore Excursion",
+          href: "/excursions/alnes-lighthouse",
         },
         {
-          label: "Private Bergen Sightseeing",
-          href: "/excursions/private-bergen-sightseeing",
+          label: "Fjord & Island Scenic Tour",
+          href: "/excursions/fjord-island-scenic-tour",
         },
         {
-          label: "Walking tour + Mount Fløyen combination",
-          href: "/excursions/bergen-walking-tour",
+          label: "Full scenic combinations",
         },
       ],
       dayPlan: [
         "Arrive early and confirm your first excursion departure",
-        "Morning: Mostraumen fjord cruise from Zachariasbryggen",
-        "Midday: Lunch in Bryggen or at the Fish Market",
-        "Afternoon: Private sightseeing, funicular tour, or walking tour plus Fløyen",
+        "Morning: Highlights & Mount Aksla or Fjord & Island Scenic Tour",
+        "Midday: Lunch in the harbour area",
+        "Afternoon: Alnes Lighthouse, Atlantic Ocean Park, or extended walking tour",
         "Keep the final hour free near the cruise port for a calm return to ship",
       ],
     },

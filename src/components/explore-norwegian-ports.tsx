@@ -19,9 +19,49 @@ export type ExploreNorwegianPortsConfig = {
 
 type ExploreNorwegianPortsProps = {
   config: ExploreNorwegianPortsConfig;
+  variant?: "full" | "compact";
 };
 
-export function ExploreNorwegianPorts({ config }: ExploreNorwegianPortsProps) {
+export function ExploreNorwegianPorts({
+  config,
+  variant = "full",
+}: ExploreNorwegianPortsProps) {
+  if (variant === "compact") {
+    return (
+      <section
+        id="norwegian-cruise-ports"
+        className="border-t bg-white"
+        aria-labelledby="explore-norwegian-ports-heading"
+      >
+        <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-12">
+          <h2
+            id="explore-norwegian-ports-heading"
+            className="mb-4 text-xl font-bold text-slate-900 sm:text-2xl"
+          >
+            Explore More Norwegian Cruise Ports
+          </h2>
+
+          <div className="text-base leading-7 text-slate-700 sm:leading-8">
+            {config.intro}
+          </div>
+
+          <ul className="mt-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2">
+            {config.cards.map((card) => (
+              <li key={card.titleHref}>
+                <a
+                  href={card.titleHref}
+                  className="font-medium text-[var(--norway-blue)] underline-offset-2 transition hover:underline"
+                >
+                  {card.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section
       id="norwegian-cruise-ports"
@@ -87,48 +127,66 @@ export function ExploreNorwegianPorts({ config }: ExploreNorwegianPortsProps) {
   );
 }
 
-export const explorePortsFromBergen: ExploreNorwegianPortsConfig = {
+export const explorePortsFromAlesund: ExploreNorwegianPortsConfig = {
   intro: (
     <>
-      Many Norwegian fjord cruises combine Bergen with other iconic ports along
-      the coast. Discover independent shore excursion planning for{" "}
+      If your itinerary includes more than one Norwegian port, plan each call
+      around your ship&apos;s timetable before you sail. Many fjord cruises pair
+      Alesund with{" "}
       <a
-        href="https://flamshoreexcursions.com"
+        href="https://bergenshoreexcursions.com"
         className="font-medium text-[var(--norway-blue)] underline-offset-2 hover:underline"
       >
-        Flam
-      </a>{" "}
-      and{" "}
+        Bergen Shore Excursions
+      </a>
+      ,{" "}
       <a
         href="https://stavangershoreexcursions.com"
         className="font-medium text-[var(--norway-blue)] underline-offset-2 hover:underline"
       >
-        Stavanger
+        Stavanger Shore Excursions
+      </a>
+      , and{" "}
+      <a
+        href="https://flamshoreexcursions.com"
+        className="font-medium text-[var(--norway-blue)] underline-offset-2 hover:underline"
+      >
+        Flam Shore Excursions
       </a>{" "}
-      — including port guides, tour comparisons, and cruise-day planners built
-      for passengers on the same itinerary.
+      — each with port guides, tour comparisons, and Cruise Smart Planners built
+      for passengers on the same sailing.
     </>
   ),
   cards: [
     {
-      title: "Flam Shore Excursions",
-      titleHref: "https://flamshoreexcursions.com",
+      title: "Bergen Shore Excursions",
+      titleHref: "https://bergenshoreexcursions.com",
       description:
-        "Explore Flam shore excursions, fjord cruises, railway tours, and cruise port planning guides.",
-      ctaLabel: "Visit Flam",
-      ctaHref: "https://flamshoreexcursions.com",
-      image: siteImages.flamPortCard,
-      imageAlt: imageAlts.flamPortCard,
+        "Compare Bergen fjord cruises, Bryggen walking tours, port guides, and return-to-ship planning tools.",
+      ctaLabel: "Visit Bergen Shore Excursions",
+      ctaHref: "https://bergenshoreexcursions.com",
+      image: siteImages.bergenPortCard,
+      imageAlt: imageAlts.bergenPortCard,
     },
     {
       title: "Stavanger Shore Excursions",
       titleHref: "https://stavangershoreexcursions.com",
       description:
         "Compare Stavanger Lysefjord cruises, walking tours, port guides, and return-to-ship planning tools.",
-      ctaLabel: "Visit Stavanger",
+      ctaLabel: "Visit Stavanger Shore Excursions",
       ctaHref: "https://stavangershoreexcursions.com",
       image: siteImages.stavangerPortCard,
       imageAlt: imageAlts.stavangerPortCard,
+    },
+    {
+      title: "Flam Shore Excursions",
+      titleHref: "https://flamshoreexcursions.com",
+      description:
+        "Explore Flam shore excursions, fjord cruises, railway tours, and cruise port planning guides.",
+      ctaLabel: "Visit Flam Shore Excursions",
+      ctaHref: "https://flamshoreexcursions.com",
+      image: siteImages.flamPortCard,
+      imageAlt: imageAlts.flamPortCard,
     },
   ],
 };

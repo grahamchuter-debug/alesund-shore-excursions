@@ -9,7 +9,7 @@ export function buildOrganizationSchema() {
     description: siteConfig.defaultDescription,
     areaServed: {
       "@type": "Place",
-      name: "Bergen, Vestland, Norway",
+      name: "Alesund, Møre og Romsdal, Norway",
     },
   };
 }
@@ -92,7 +92,7 @@ export function buildBreadcrumbSchema(
 
 export function buildItemListSchema(
   items: readonly { name: string; description: string }[],
-  listName = "Popular Bergen shore excursions for cruise passengers",
+  listName = "Popular Alesund shore excursions for cruise passengers",
 ) {
   return {
     "@context": "https://schema.org",
