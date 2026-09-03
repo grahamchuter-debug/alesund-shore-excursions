@@ -29,11 +29,8 @@ export const atlanticOceanParkExcursion: ExcursionData = {
   ],
   gallery: [
     { src: siteImages.atlanticOceanPark, alt: imageAlts.atlanticOceanPark },
-    {
-      src: siteImages.atlanticOceanParkExterior,
-      alt: imageAlts.atlanticOceanParkExterior,
-    },
     { src: siteImages.harbour, alt: imageAlts.harbour },
+    { src: siteImages.waterfront, alt: imageAlts.waterfront },
     { src: siteImages.artNouveau, alt: imageAlts.artNouveau },
   ],
   highlights: [
@@ -105,8 +102,8 @@ export const atlanticOceanParkExcursion: ExcursionData = {
     { label: "One day in Alesund", href: "/one-day-in-alesund" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book Atlantic Ocean Park?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Read the Atlantic Ocean Park notes, then compare other options",
   ctaText:
-    "Explore marine wildlife at Atlanterhavsparken with timing built for cruise passengers and families.",
+    "Use these notes to judge aquarium fit for your hours ashore, then compare city and coastal options. This site does not sell tickets.",
 };

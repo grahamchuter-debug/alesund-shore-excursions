@@ -16,7 +16,7 @@ export const alesundTourCards: readonly AlesundTourCard[] = [
     imageAlt: imageAlts.highlightsCard,
     title: "Alesund Highlights & Mount Aksla Shore Excursion",
     description:
-      "Headline city tour with Mount Aksla viewpoint, town centre, Art Nouveau district, and harbour views — Alesund's signature cruise-friendly introduction.",
+      "Headline city tour with Mount Aksla viewpoint, town centre, Art Nouveau district, and harbour views. Ålesund's signature cruise-friendly introduction.",
     accent: "blue",
   },
   {
@@ -25,7 +25,7 @@ export const alesundTourCards: readonly AlesundTourCard[] = [
     imageAlt: imageAlts.walkingTourCard,
     title: "Alesund Walking Tour for Cruise Passengers",
     description:
-      "Guided walk through Art Nouveau architecture, the harbourfront, local history, and the compact town centre — short and extended options available.",
+      "Guided walk through Art Nouveau architecture, the harbourfront, local history, and the compact town centre. Short and extended options available.",
     accent: "red",
   },
   {
@@ -52,7 +52,7 @@ export const alesundTourCards: readonly AlesundTourCard[] = [
     imageAlt: imageAlts.fjordIslandCard,
     title: "Fjord & Island Scenic Tour from Alesund",
     description:
-      "Scenic drive through the Sunnmøre region with island communities, fjord viewpoints, and coastal landscapes on longer port days.",
+      "Scenic drive through the Sunnmøre region with island communities, fjord viewpoints, and coastal landscapes. Needs a long, confirmed day.",
     accent: "blue",
   },
 ] as const;

@@ -30,9 +30,9 @@ export const alesundWalkingTourExcursion: ExcursionData = {
   ],
   gallery: [
     { src: siteImages.artNouveau, alt: imageAlts.artNouveau },
-    { src: siteImages.artNouveauStreet, alt: imageAlts.artNouveauStreet },
     { src: siteImages.harbour, alt: imageAlts.harbour },
     { src: siteImages.waterfront, alt: imageAlts.waterfront },
+    { src: siteImages.mountAksla, alt: imageAlts.mountAksla },
   ],
   highlights: [
     "Art Nouveau architecture and Jugendstilsenteret district",
@@ -131,8 +131,8 @@ export const alesundWalkingTourExcursion: ExcursionData = {
     { label: "One day in Alesund", href: "/one-day-in-alesund" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your Alesund walking tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Read the walking tour notes, then compare other Ålesund options",
   ctaText:
-    "Explore Art Nouveau streets and the harbourfront with a guide who understands cruise timetables.",
+    "Use these notes to understand short-port city fit, then compare Mount Aksla, Alnes and fjord-island options. This site does not sell tickets.",
 };

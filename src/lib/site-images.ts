@@ -45,7 +45,7 @@ export const imageAlts = {
   artNouveau:
     "Art Nouveau architecture in Alesund town centre rebuilt after the 1904 fire",
   artNouveauStreet:
-    "Ornate Art Nouveau facade on a street in central Alesund",
+    "Art Nouveau facade photograph with unclear Ålesund location provenance (not used as local gallery asset)",
   waterfront:
     "Alesund waterfront and harbour area for cruise passenger shore excursions",
   portGuide:
@@ -59,7 +59,7 @@ export const imageAlts = {
   atlanticOceanPark:
     "Marine wildlife exhibit at Atlanterhavsparken Atlantic Ocean Park in Alesund",
   atlanticOceanParkExterior:
-    "Atlantic Ocean Park aquarium built into the coastal landscape west of Alesund",
+    "Interior aquarium tank with Atlantic cod at Atlanterhavsparken (not an exterior building view)",
   fjordIsland:
     "Sunnmøre archipelago and fjord scenery on a scenic tour from Alesund",
   highlightsCard:
@@ -73,9 +73,9 @@ export const imageAlts = {
   fjordIslandCard:
     "Fjord and island scenic tour through the Sunnmøre region from Alesund",
   flamPortCard:
-    "Flam harbour with a cruise ship at the pier — Flam Shore Excursions",
+    "Flam harbour with a cruise ship at the pier, Flam Shore Excursions",
   bergenPortCard:
-    "Bergen harbour and waterfront — Bergen Shore Excursions",
+    "Bergen harbour and waterfront, Bergen Shore Excursions",
   stavangerPortCard:
-    "Vågen harbour in Stavanger with a cruise ship docked beside waterfront buildings — Stavanger Shore Excursions",
+    "Vågen harbour in Stavanger with a cruise ship docked beside waterfront buildings, Stavanger Shore Excursions",
 } as const;

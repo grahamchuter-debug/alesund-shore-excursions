@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sync:schedules": "node scripts/sync-alesund-schedules.mjs",
+    "qa:alesund": "node scripts/qa-alesund-world20.mjs"
   },
   "dependencies": {
     "next": "16.2.6",

@@ -9,7 +9,7 @@ export const alnesLighthouseExcursion: ExcursionData = {
   lead: "Coastal excursion to Godøya island with Atlantic Ocean scenery, historic lighthouse visit, and photography stops — a strong choice for four-to-six-hour Alesund port calls.",
   metaTitle: "Alnes Lighthouse Shore Excursion from Alesund",
   metaDescription:
-    "Book the Alnes Lighthouse shore excursion from Alesund. Atlantic coast scenery, lighthouse visit, coastal photography stops, and return-to-ship timing for cruise passengers.",
+    "Plan the Alnes Lighthouse shore excursion from Alesund. Atlantic coast scenery, lighthouse visit, coastal photography stops, and return-to-ship timing for cruise passengers.",
   heroImage: siteImages.alnesLighthouse,
   heroImageAlt: imageAlts.alnesLighthouse,
   heroBadge: "Atlantic coast experience from Alesund",
@@ -108,8 +108,8 @@ export const alnesLighthouseExcursion: ExcursionData = {
     { label: "Alesund port guide", href: "/alesund-port-guide" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your Alnes Lighthouse tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Read the Alnes Lighthouse notes, then compare other options",
   ctaText:
-    "Experience Atlantic coast scenery and a historic lighthouse with timing built for cruise passengers.",
+    "Use these notes to judge coastal fit for your hours ashore, then compare city and fjord-island options. This site does not sell tickets.",
 };

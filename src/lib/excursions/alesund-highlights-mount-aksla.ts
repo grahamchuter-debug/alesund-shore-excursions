@@ -9,7 +9,7 @@ export const alesundHighlightsMountAkslaExcursion: ExcursionData = {
   lead: "Alesund's headline shore excursion — city highlights with Mount Aksla viewpoint, town centre, Art Nouveau district, and harbour views designed around cruise timetables.",
   metaTitle: "Alesund Highlights & Mount Aksla Shore Excursion",
   metaDescription:
-    "Book the Alesund Highlights and Mount Aksla shore excursion for cruise passengers. Viewpoint panoramas, Art Nouveau streets, harbour views, and return-to-ship friendly timing.",
+    "Plan the Alesund Highlights and Mount Aksla shore excursion for cruise passengers. Viewpoint panoramas, Art Nouveau streets, harbour views, and return-to-ship friendly timing.",
   heroImage: siteImages.highlightsTour,
   heroImageAlt: imageAlts.highlightsCard,
   heroBadge: "Headline tour for Alesund cruise passengers",
@@ -32,7 +32,7 @@ export const alesundHighlightsMountAkslaExcursion: ExcursionData = {
     { src: siteImages.mountAksla, alt: imageAlts.mountAksla },
     { src: siteImages.harbour, alt: imageAlts.harbour },
     { src: siteImages.artNouveau, alt: imageAlts.artNouveau },
-    { src: siteImages.artNouveauStreet, alt: imageAlts.artNouveauStreet },
+    { src: siteImages.waterfront, alt: imageAlts.waterfront },
   ],
   highlights: [
     "Mount Aksla viewpoint with panoramic city and island views",
@@ -104,8 +104,8 @@ export const alesundHighlightsMountAkslaExcursion: ExcursionData = {
     { label: "One day in Alesund", href: "/one-day-in-alesund" },
   ],
   bookingHref: "/excursions",
-  bookingLabel: "Book this excursion",
-  ctaTitle: "Ready to book your Alesund highlights tour?",
+  bookingLabel: "Explore this excursion",
+  ctaTitle: "Read the Highlights & Mount Aksla notes, then compare other options",
   ctaText:
-    "See Mount Aksla, Art Nouveau streets, and harbour views with a guide who understands cruise timetables.",
+    "Use these notes to judge fit for your hours ashore, then compare walking, Alnes and fjord-island options. This site does not sell tickets.",
 };

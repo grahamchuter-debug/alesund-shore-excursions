@@ -3,12 +3,14 @@
 :root {
   --background: #ffffff;
   --foreground: #0f172a;
+  --surface: #f8fafc;
   --surface-muted: #f4f8fc;
   --navy: #0a2540;
   --navy-deep: #061a2e;
   --norway-blue: #0066b3;
   --norway-blue-hover: #005a9e;
   --norway-red: #ba0c2f;
+  --accent-soft: #7aa8c9;
   --border-light: #e2e8f0;
 }
 
@@ -58,7 +60,9 @@ body {
 }
 
 .btn-primary {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 9999px;
   background-color: var(--norway-blue);
   padding: 0.625rem 1.5rem;
@@ -104,6 +108,26 @@ body {
   background-color: var(--norway-blue-hover);
 }
 
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-light);
+  background: transparent;
+  padding: 0.625rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--norway-blue);
+  background: var(--surface);
+}
+
 .page-hero {
   background-size: cover;
   background-position: center;
@@ -116,6 +140,22 @@ body {
     rgb(6 26 46 / 0.78) 0%,
     rgb(10 37 64 / 0.62) 100%
   );
+}
+
+.hero-eyebrow,
+.section-eyebrow {
+  letter-spacing: 0.16em;
+}
+
+.hero-eyebrow {
+  color: var(--accent-soft);
+}
+
+.section-eyebrow {
+  color: var(--norway-blue);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
 }
 
 .badge-accent-red {

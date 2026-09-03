@@ -1,6 +1,6 @@
 export const siteNavLinks = [
   { label: "Excursions", href: "/excursions" },
-  { label: "Port Guide", href: "/alesund-port-guide" },
-  { label: "One Day", href: "/one-day-in-alesund" },
-  { label: "Worth Visiting?", href: "/is-alesund-worth-visiting" },
+  { label: "Plan your day", href: "/one-day-in-alesund" },
+  { label: "Ship schedule", href: "/ship-schedule" },
+  { label: "Port guide", href: "/alesund-port-guide" },
 ] as const;
