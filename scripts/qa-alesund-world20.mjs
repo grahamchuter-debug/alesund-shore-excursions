@@ -28,14 +28,15 @@ const rows = data.rows || [];
 const integrity = data.integrity || {};
 
 const expected = {
-  total: 207,
+  total: 260,
   y2026: 139,
   y2027: 68,
+  y2028: 53,
   first: "2026-06-01",
-  last: "2027-12-21",
-  ships: 58,
-  lines: 23,
-  months: 15,
+  last: "2028-11-20",
+  ships: 65,
+  lines: 24,
+  months: 25,
   busiest: { key: "2026-07", count: 49 },
   light: { key: "2027-12", count: 1 },
 };
@@ -82,10 +83,10 @@ if (integrity.cruiseLines !== expected.lines) {
   pass(`cruise lines ${expected.lines}`);
 }
 
-if (integrity.has2028 || rows.some((r) => String(r.arrival_date).startsWith("2028"))) {
-  fail("2028 schedule data present");
+if ((integrity.byYear?.["2028"] ?? 0) !== 53 || !integrity.has2028) {
+  fail(`2028 ${integrity.byYear?.["2028"]}, expected 53`);
 } else {
-  pass("no 2028 schedule data");
+  pass(`2028 calls 53`);
 }
 
 const required = [
@@ -266,6 +267,16 @@ const expectedMonths = [
   "2027-10",
   "2027-11",
   "2027-12",
+  "2028-02",
+  "2028-03",
+  "2028-04",
+  "2028-05",
+  "2028-06",
+  "2028-07",
+  "2028-08",
+  "2028-09",
+  "2028-10",
+  "2028-11"
 ];
 if (monthKeys.join(",") !== expectedMonths.join(",")) {
   fail(`month keys ${monthKeys.join(",")} do not match expected set`);
